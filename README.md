@@ -139,6 +139,10 @@ instance, so also set a spending limit in your provider's dashboard.
 Import the repo on Vercel; it detects Vite. Add the variables above under
 Environment Variables and deploy. `/api/*` runs as one serverless function.
 
+## How it was built
+
+I built Basil with AI coding tools: much of the code was written with Claude Code. I decided what the game should be, reviewed and tested the changes, and put the art together from the packs credited below.
+
 ## Credits
 
 The art, fonts and sound come from free packs by KARSIORI, Frostwindz,
@@ -155,4 +159,5 @@ that licence.
 
 - **[Courseflix](https://github.com/aboodgitawaida/Courseflix)**: Netflix-style course discovery for UTM students, with reviews, recommendations and 2,600+ courses. [courseflix.ca](https://www.courseflix.ca)
 - **[LotPulse](https://github.com/aboodgitawaida/LotPulse)**: live, student-reported parking enforcement alerts for UTM campus lots. [lotpulse-utm.vercel.app](https://lotpulse-utm.vercel.app)
-- **[Vitals](https://github.com/aboodgitawaida/Vitals)**: camera-based heart-rate estimation from an ordinary laptop webcam, run entirely on your own machine. [vitals-track.vercel.app](https://vitals-track.vercel.app)
+- **[Vitals](https://github.com/aboodgitawaida/Vitals)**: heart rate from an ordinary webcam, measured entirely in the browser. [vitals-track.vercel.app](https://vitals-track.vercel.app)
+- **[Emblem](https://github.com/aboodgitawaida/Emblem)**: a macOS menu bar Now Playing item that morphs into the artist's logo (Swift, SwiftUI).
