@@ -30,7 +30,7 @@
     "playwright": "^1.64.1",
     "tsx": "^4.23.15",
     "typescript": "~5.9.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^5.0.5"
   },
   "description": "A cosy pixel-art kitchen: type what you bought, watch it land on the shelves, and let Basil the cat tell you what you can cook.",
